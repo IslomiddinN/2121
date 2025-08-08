@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ottoman — Turkish Restaurant</title>
+  <meta name="description" content="Ottoman — authentic Turkish cuisine. Reserve a table, see the menu and gallery." />
+  <link rel="icon" href="favicon.ico" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+  <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home"><img src="images/logo.png" alt="Ottoman logo"></a>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home" data-tr="Ana Sayfa" data-ru="Главная" data-en="Home">Home</a></li>
+          <li><a href="#menu" data-tr="Menü" data-ru="Меню" data-en="Menu">Menu</a></li>
+          <li><a href="#gallery" data-tr="Galeri" data-ru="Галерея" data-en="Gallery">Gallery</a></li>
+          <li><a href="#about" data-tr="Hakkımızda" data-ru="О ресторане" data-en="About">About</a></li>
+          <li><a href="#booking" data-tr="Rezervasyon" data-ru="Бронирование" data-en="Booking">Booking</a></li>
+          <li><a href="#contact" data-tr="İletişim" data-ru="Контакты" data-en="Contact">Contact</a></li>
+          <li><a href="#reviews" data-tr="Yorumlar" data-ru="Отзывы" data-en="Reviews">Reviews</a></li>
+        </ul>
+      </nav>
+      <div class="header-right">
+        <div class="lang-switch">
+          <button class="lang-btn" data-lang="tr">TR</button>
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ru">RU</button>
+        </div>
+        <button class="burger" id="burger" aria-label="Toggle menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero" style="background-image: url('images/hero.jpg');">
+      <div class="overlay"></div>
+      <div class="container hero-inner" data-aos="fade-up">
+        <h1 data-tr="Lezzet Durağı" data-ru="Оттоман — Настоящая турецкая кухня" data-en="Ottoman — Authentic Turkish Cuisine">Ottoman — Authentic Turkish Cuisine</h1>
+        <p data-tr="Gerçek Türk lezzetleri sizi bekliyor." data-ru="Настоящие турецкие блюда ждут вас." data-en="Taste authentic Turkish flavors.">Taste authentic Turkish flavors.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#menu" data-tr="Menüye Göz At" data-ru="Смотреть меню" data-en="Explore Menu">Explore Menu</a>
+          <a class="btn btn-outline" href="#booking" data-tr="Rezervasyon Yap" data-ru="Забронировать" data-en="Book a Table">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="section">
+      <div class="container" data-aos="fade-up">
+        <h2 data-tr="Menümüz" data-ru="Наше меню" data-en="Our Menu">Our Menu</h2>
+        <div class="cards">
+          <article class="card" data-aos="fade-up" data-aos-delay="100">
+            <img src="images/dish1.jpg" alt="Adana Kebap">
+            <div class="card-body">
+              <h3 data-tr="Adana Kebap" data-ru="Адана кебаб" data-en="Adana Kebab">Adana Kebab</h3>
+              <p class="price">120₺</p>
+              <p data-tr="Острое мясное блюдо на шампурах." data-ru="Острое мясное блюдо на шампурах." data-en="Spicy minced lamb skewers.">Spicy minced lamb skewers.</p>
+              <button class="btn small" data-tr="Подробнее" data-ru="Подробнее" data-en="More">More</button>
+            </div>
+          </article>
+
+          <article class="card" data-aos="fade-up" data-aos-delay="200">
+            <img src="images/dish2.jpg" alt="Lahmacun">
+            <div class="card-body">
+              <h3 data-tr="Lahmacun" data-ru="Лахмаджун" data-en="Lahmacun">Lahmacun</h3>
+              <p class="price">50₺</p>
+              <p data-tr="Тонкая лепёшка с мясом и специями." data-ru="Тонкая лепёшка с мясом и специями." data-en="Thin flatbread with seasoned minced meat.">Thin flatbread with seasoned minced meat.</p>
+              <button class="btn small" data-tr="Подробнее" data-ru="Подробнее" data-en="More">More</button>
+            </div>
+          </article>
+
+          <article class="card" data-aos="fade-up" data-aos-delay="300">
+            <img src="images/dish3.jpg" alt="Baklava">
+            <div class="card-body">
+              <h3 data-tr="Baklava" data-ru="Баклава" data-en="Baklava">Baklava</h3>
+              <p class="price">40₺</p>
+              <p data-tr="Сладкий слоёный десерт с орехами и сиропом." data-ru="Сладкий слоёный десерт с орехами и сиропом." data-en="Layered pastry with nuts and syrup.">Layered pastry with nuts and syrup.</p>
+              <button class="btn small" data-tr="Подробнее" data-ru="Подробнее" data-en="More">More</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="container" data-aos="fade-up">
+        <h2 data-tr="Galeri" data-ru="Галерея" data-en="Gallery">Gallery</h2>
+        <!-- Swiper -->
+        <div class="swiper-container gallery-swiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide"><img src="images/interior1.jpg" alt="Interior"></div>
+            <div class="swiper-slide"><img src="images/interior2.jpg" alt="Interior"></div>
+            <div class="swiper-slide"><img src="images/dish1.jpg" alt="Dish"></div>
+            <div class="swiper-slide"><img src="images/dish2.jpg" alt="Dish"></div>
+          </div>
+          <!-- pagination -->
+          <div class="swiper-pagination"></div>
+          <!-- navigation buttons -->
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section dark">
+      <div class="container" data-aos="fade-up">
+        <h2 data-tr="Hakkımızda" data-ru="О ресторане" data-en="About Us">About Us</h2>
+        <p data-tr="Ottoman, aile tarifleri ve geleneksel tatlarla kurulmuştur." data-ru="Ottoman основан на семейных рецептах и традиционных вкусах." data-en="Ottoman was founded on family recipes and traditional flavors.">
+          Ottoman was founded on family recipes and traditional flavors. We bring Istanbul's classic tastes to the city.
+        </p>
+      </div>
+    </section>
+
+    <section id="booking" class="section">
+      <div class="container" data-aos="fade-up">
+        <h2 data-tr="Rezervasyon Yapın" data-ru="Забронируйте столик" data-en="Make a Reservation">Make a Reservation</h2>
+        <form id="bookingForm" class="booking-form" method="POST" action="https://formspree.io/f/REPLACE_WITH_YOUR_FORM_ID">
+          <div class="form-grid">
+            <input name="name" type="text" placeholder="Name / Имя / Ad" required>
+            <input name="phone" type="tel" placeholder="Phone / Телефон / Telefon" required>
+            <input name="email" type="email" placeholder="Email" required>
+            <input name="date" type="date" required>
+            <input name="time" type="time" required>
+            <input name="people" type="number" min="1" max="20" placeholder="Guests" required>
+          </div>
+          <textarea name="message" placeholder="Notes / Примечания / Notlar"></textarea>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Reservation</button>
+            <div id="formStatus" class="form-status" aria-live="polite"></div>
+          </div>
+        </form>
+        <p class="muted" style="margin-top:12px;">We will send reservation confirmations to <strong>qq6584881@gmail.com</strong>.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container" data-aos="fade-up">
+        <h2 data-tr="İletişim" data-ru="Контакты" data-en="Contact">Contact</h2>
+        <div class="contact-grid">
+          <div>
+            <h3 data-tr="Adres" data-ru="Адрес" data-en="Address">Address</h3>
+            <p data-tr="İstanbul, Türkiye" data-ru="Стамбул, Турция" data-en="Istanbul, Turkey">Istanbul, Turkey</p>
+            <h3 data-tr="Telefon" data-ru="Телефон" data-en="Phone">Phone</h3>
+            <p>+90 555 010 2020</p>
+            <h3 data-tr="Email" data-ru="Email" data-en="Email">Email</h3>
+            <p>qq6584881@gmail.com</p>
+            <div class="socials">
+              <a href="#" aria-label="Instagram" class="social">Instagram</a>
+              <a href="#" aria-label="Facebook" class="social">Facebook</a>
+            </div>
+          </div>
+          <div class="map">
+            <!-- Simple responsive Google Maps embed, user can replace with exact coords -->
+            <iframe src="https://maps.google.com/maps?q=istanbul&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="reviews" class="section dark">
+      <div class="container" data-aos="fade-up">
+        <h2 data-tr="Yorumlar" data-ru="Отзывы" data-en="Reviews">Reviews</h2>
+        <div class="reviews-carousel">
+          <div class="review" data-aos="fade-up">
+            <p>“Amazing flavors and cozy atmosphere. Best kebab in town!”</p>
+            <strong>— Anna</strong>
+          </div>
+          <div class="review" data-aos="fade-up" data-aos-delay="100">
+            <p>“Превосходная кухня, рекомендую.”</p>
+            <strong>— Sergey</strong>
+          </div>
+          <div class="review" data-aos="fade-up" data-aos-delay="200">
+            <p>“Harika! Hem lezzetli hem şık.”</p>
+            <strong>— Mehmet</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button id="toTop" title="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Ottoman</p>
+      <p class="muted">Made for your restaurant — ready for GitHub Pages</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
